@@ -52,4 +52,4 @@ pd.DataFrame({
 }).sort_values('Importance', ascending=False).to_csv('feature_importance.csv', index=False)
 
 print("\nSaved model_info.csv and feature_importance.csv")
-print("Done — now run: python app.py")
+print("Done — now run: streamlit run app.py")
